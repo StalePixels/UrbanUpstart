@@ -1,6 +1,18 @@
 # Urban Upstart Enhancer
 
-A mod of the Spectrum adventure Urban Upstart for the ZX Spectrum Next, with new 256-colour pictures of the locations. Its start-up is that of SPO/OGE.
+A mod of the Spectrum adventure Urban Upstart for the ZX Spectrum Next, with new 256-colour pictures of the locations. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/loading.png" width="256" height="192" alt="The loading screen"> <img src="docs/screenshots/bookshop.png" width="256" height="192" alt="Grime Street, opposite Arthur's Books"> <img src="docs/screenshots/kitchen.png" width="256" height="192" alt="The kitchen">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Urban Upstart Enhancer](https://spun.nextbestnetwork.com/catalogue/f81s1u). On a Next with SPUN:
+
+```
+.spun get f81s1u
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/f81s1u/download), copy its files to a folder on the SD card, and open `UrbanUpstart.nex` in the NextZXOS Browser. The game's page is [www.stalepixels.com/dev/spooge/urban_upstart](https://www.stalepixels.com/dev/spooge/urban_upstart/).
 
 The first run downloads the original tape file through the Next's WiFi and saves it as `URBANUPS.TAP`, beside the NEX. Later runs need no network. You can also put the file there yourself. The program checks its size and its CRC32 at each start, and never writes over a file that is on the card.
 
