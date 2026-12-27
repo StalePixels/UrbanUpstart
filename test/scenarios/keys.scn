@@ -1,0 +1,10 @@
+# The program with the TAP on the card. test/keys.lua types.
+put $UU_NEX /uu/UrbanUpstart.nex
+put $UU_TAP /uu/URBANUPS.TAP
+autostart CD "/uu"
+autostart .nexload UrbanUpstart.nex
+no-network
+mame -nothrottle
+keytiming 0.05 0.05 0.05
+seconds 1500
+timeout 300

@@ -1,0 +1,6 @@
+# The next run, on the card that `first` leaves, with no WiFi module: no download.
+autostart (the card has its own)
+no-network
+mame -rs232_esp ""
+seconds 16
+expect 15 UUSTATE 8 04

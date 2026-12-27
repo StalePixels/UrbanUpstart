@@ -1,0 +1,16 @@
+# A later start from the browser, on a copy of the card that `player` leaves.
+# The TAP comes before the NEX there.
+autostart (the card has its own)
+no-network
+mame -nothrottle
+keytiming 0.1 0.1 0.2
+key 10 {ENTER}
+key 14 {DOWN}
+key 15 {DOWN}
+key 16 {ENTER}
+key 19 {DOWN}
+key 20 {DOWN}
+key 21 {DOWN}
+key 22 {ENTER}
+seconds 1500
+timeout 300

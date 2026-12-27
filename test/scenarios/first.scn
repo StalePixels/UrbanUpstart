@@ -1,0 +1,8 @@
+# The first run: the file comes from the real server.
+put $UU_NEX /uu/UrbanUpstart.nex
+autostart CD "/uu"
+autostart .nexload UrbanUpstart.nex
+live cdn.nextbestnetwork.com
+seconds 40
+expect 38 UUSTATE 8 04
+check /uu/URBANUPS.TAP $UU_TAP

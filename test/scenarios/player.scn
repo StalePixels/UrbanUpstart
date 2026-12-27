@@ -1,0 +1,15 @@
+# The program as a player gets it: the NEX alone in a folder, and no TAP. The
+# NextZXOS browser starts it. The list there is ., .. and the files by name. The
+# TAP comes from the real server. test/ours.lua plays an empty list.
+put $UU_NEX /uugame/Urban/UrbanUpstart.nex
+autostart CD "/uugame"
+live cdn.nextbestnetwork.com
+keytiming 0.1 0.1 0.2
+key 10 {ENTER}
+key 14 {DOWN}
+key 15 {DOWN}
+key 16 {ENTER}
+key 19 {DOWN}
+key 20 {DOWN}
+key 21 {ENTER}
+seconds 200
